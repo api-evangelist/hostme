@@ -66,7 +66,7 @@
 
 Hostme provides a platform for restaurants and hospitality businesses to manage reservations, guest communications, and table management through a cloud‑based solution. The service offers APIs that enable integration with booking engines, point‑of‑sale systems, and custom front‑ends, allowing developers to create seamless reservation experiences, automate guest notifications, and retrieve real‑time availability data. Hostme aims to streamline operations, improve customer engagement, and support data‑driven decision making for venues of all sizes.
 
-**Areas:** Restaurant · Reservations · Hospitality · API · Platform
+**Areas:** Restaurant · Reservations · Hospitality · Platform
 
 ## Hostme on APIs.io
 
@@ -86,22 +86,22 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.hostmeapp.com)
 
 ## API Evangelist rating
 
-**Kin Score 3.1** — minimal · rubric 0.27.0 · scored 2026-12-04
+**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
+| Discoverability | 35.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -127,8 +127,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hostme/](https://apis.io/providers/hostme/).
 
