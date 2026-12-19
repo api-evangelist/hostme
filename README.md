@@ -66,7 +66,7 @@
 
 Hostme provides a platform for restaurants and hospitality businesses to manage reservations, guest communications, and table management through a cloud‑based solution. The service offers APIs that enable integration with booking engines, point‑of‑sale systems, and custom front‑ends, allowing developers to create seamless reservation experiences, automate guest notifications, and retrieve real‑time availability data. Hostme aims to streamline operations, improve customer engagement, and support data‑driven decision making for venues of all sizes.
 
-**Areas:** Restaurant · Reservations · Hospitality · Platform
+**Areas:** Restaurant · Reservations · Hospitality · Platform · Table Management · Guest CRM · Marketing Campaigns · AI Host · Online Ordering · Analytics · Waitlist
 
 ## Hostme on APIs.io
 
@@ -76,17 +76,35 @@ Everything profiled for Hostme is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Hostme Domain Security](https://apis.io/security/hostme/hostme-domain-security/)
+- [Hostme Trust Center](https://apis.io/security/hostme/hostme-trust-center/)
+- [Hostme Vulnerability Disclosure](https://apis.io/security/hostme/hostme-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Hostme Plans Pricing](https://apis.io/plans/hostme/hostme-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.hostmeapp.com)
+- [Documentation](https://docs.hostmeapp.com)
+- [Getting started](https://www.hostmeapp.com/get-started)
+- [Pricing](https://www.hostmeapp.com/pricing)
+- [Changelog](https://www.hostmeapp.com/whats-new)
+- [Blog](https://www.hostmeapp.com/blog)
+- [Security](https://www.hostmeapp.com/security)
+- [Compliance](https://www.hostmeapp.com/security)
+- [Terms of service](https://www.hostmeapp.com/terms-of-use)
+- [Privacy policy](https://www.hostmeapp.com/privacy-policy)
+- [GitHub](https://github.com/HostMeApp)
 
 ## API Evangelist rating
 
